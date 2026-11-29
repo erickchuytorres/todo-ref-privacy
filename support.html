@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Soporte y contacto para la aplicación TodoREF.">
+  <link rel="icon" type="image/png" href="app-icon.png">
+  <link rel="apple-touch-icon" href="app-icon.png">
+  <title>Soporte — TodoREF</title>
+  <style>
+    :root { color-scheme: dark; --bg: #3f4b3b; --ink: #ffeddf; --accent: #8fc49a; --panel: #303a2e; --line: #ffffff20; --muted: #d4ddce; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--ink); font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .topbar { height: 7px; background: var(--accent); }
+    main { width: min(100% - 32px, 780px); margin: 54px auto; padding: clamp(25px, 6vw, 54px); background: var(--panel); border: 1px solid var(--line); border-radius: 25px; box-shadow: 0 22px 65px #17201655; }
+    .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 35px; color: var(--accent); font-size: .82rem; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; }
+    .brand-mark { display: block; width: 46px; height: 46px; border: 1px solid #ffffff40; border-radius: 13px; object-fit: cover; }
+    h1 { margin: 0; font-size: clamp(2rem, 7vw, 3rem); line-height: 1.12; letter-spacing: -.045em; }
+    .intro { margin: 15px 0 29px; color: var(--muted); }
+    h2 { margin: 29px 0 7px; color: var(--accent); font-size: 1.08rem; }
+    p { margin: 0 0 14px; }
+    .contact-card { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 15px; margin-top: 24px; padding: 20px; border: 1px solid var(--line); border-radius: 16px; background: #ffffff08; }
+    .contact-card p { margin: 0; }
+    .email { color: var(--accent); overflow-wrap: anywhere; }
+    .button { display: inline-block; padding: 10px 17px; border-radius: 12px; background: var(--accent); color: #172016; font-weight: 700; text-decoration: none; }
+    .button:hover { filter: brightness(1.08); }
+    footer { display: flex; justify-content: space-between; gap: 12px; margin-top: 38px; padding-top: 19px; border-top: 1px solid var(--line); color: var(--muted); font-size: .86rem; }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    @media (max-width: 520px) { main { margin: 18px auto; border-radius: 19px; } footer { flex-direction: column; } }
+    @media (prefers-reduced-motion: no-preference) { main { animation: appear .45s ease-out both; } @keyframes appear { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } } }
+  </style>
+</head>
+<body>
+  <div class="topbar" aria-hidden="true"></div>
+  <main>
+    <div class="brand"><img class="brand-mark" src="app-icon.png" alt=""><span>TodoREF</span></div>
+    <h1>Soporte</h1>
+    <p class="intro">¿Tienes preguntas, encontraste un problema o quieres compartir una sugerencia sobre TodoREF? Puedes contactar al desarrollador por correo electrónico.</p>
+
+    <h2>Contacto</h2>
+    <p>Al escribir, incluye una descripción del problema y, si aplica, el modelo de tu dispositivo y la versión de iOS. No incluyas información confidencial ni datos sensibles en tu mensaje.</p>
+    <div class="contact-card">
+      <p><a class="email" href="mailto:lightninginwater@outlook.com">lightninginwater@outlook.com</a></p>
+      <a class="button" href="mailto:lightninginwater@outlook.com?subject=Soporte%20TodoREF">Enviar correo</a>
+    </div>
+
+    <footer><span>TodoREF · <a href="index.html">Política de privacidad</a></span><span>Soporte de la aplicación</span></footer>
+  </main>
+</body>
+</html>
