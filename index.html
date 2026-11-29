@@ -21,6 +21,8 @@
     h2 { margin: 29px 0 7px; color: var(--accent); font-size: 1.08rem; letter-spacing: .01em; }
     p { margin: 0 0 14px; }
     footer { display: flex; justify-content: space-between; gap: 12px; margin-top: 38px; padding-top: 19px; border-top: 1px solid var(--line); color: var(--muted); font-size: .86rem; }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
     @media (max-width: 520px) { main { margin: 18px auto; border-radius: 19px; } footer { flex-direction: column; } }
     @media (prefers-reduced-motion: no-preference) { main { animation: appear .45s ease-out both; } @keyframes appear { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } } }
   </style>
@@ -55,7 +57,7 @@
     <h2>Contacto</h2>
     <p>Si tienes preguntas sobre esta política, contacta al desarrollador de TodoREF a través de la información de soporte publicada en App Store.</p>
 
-    <footer><span>TodoREF · Política de privacidad</span><span>Actualizada el 28 nov 2026</span></footer>
+    <footer><span>TodoREF · <a href="support.html">Soporte</a></span><span>Actualizada el 28 nov 2026</span></footer>
   </main>
 </body>
 </html>
